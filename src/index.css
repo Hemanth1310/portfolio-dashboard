@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+
+:root{
+  @apply font-[roboto];
+  background-color: rgb(24 3 23);
+  color: white;
+}
+
+@theme{
+  --color-blue:'#2CBCE9';
+  --color-red:'#DC4492';
+  --color-yellow:"#FDCC49";
+  --color-grey:"#ededed";
+  --color-deep-blue:"#010026";
+  --color-dark-grey:"#757575";
+  --color-opaque-black:"rgba(0,0,0,0.35)";
+  --color-bgg-from : '#00b5ee';
+  --color-bgg-via : '#ff45a4' ;
+  --color-bgg-to : 'ffba00';
+  --font-sans:''
+
+}
+
+.bg-image{
+  background-image: url('assets/noise.webp');
+}
