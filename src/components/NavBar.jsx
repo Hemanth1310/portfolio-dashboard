@@ -22,7 +22,7 @@ const NavBar = () => {
                 behavior: "smooth"
             })
         }
-        setIsMobileMenuOpen(flase)
+        setIsMobileMenuOpen(false)
     }
   return (
     <div >
